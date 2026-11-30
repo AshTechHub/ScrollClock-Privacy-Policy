@@ -6,7 +6,7 @@ description: How ScrollClock handles information. Your counts and settings stay 
 
 # ScrollClock Privacy Policy
 
-Last updated: 30 November 2026
+Last updated: 1 December 2026
 
 ScrollClock (“the app”) is an Android app published by AshMade (“I”, “me”). It counts the Instagram Reels you scroll through each day and shows you the number, together with the time you spend on Reels. It also offers streaks, weekly recaps, a yearly estimate based on your own average, home-screen widgets, reminders, an optional Reel lock, and an Explore tab with simple things to do instead of scrolling. This policy explains what the app does with information. The terms of the optional purchase are in the [Terms of Use](terms/).
 
@@ -73,7 +73,7 @@ On newer versions of Android, Advanced Protection mode may stop apps like Scroll
 The Reel lock is off until you switch it on in Settings. You can choose a daily limit, quiet hours, or both, and whether the lock is gentle or strict. When your limit is reached or quiet hours begin, and you are on the Reels screen in Instagram, ScrollClock covers that screen with its own lock screen. Only the Reels screen is covered. The rest of Instagram works as usual.
 
 - The lock screen has a “Leave Reels” button, which takes you to your phone’s home screen. In gentle mode it also lets you unlock Reels for 5 minutes, up to 3 times a day. In strict mode there is no unlocking.
-- Making the lock easier (a higher limit, fewer quiet hours, strict to gentle, or switching a rule off) starts the next day. Making it stricter applies at once. This is so the lock cannot be dropped on impulse.
+- You can change the lock or switch it off at any time in Settings, and every change applies at once.
 - While a strict lock applies, pausing the counter is not available.
 - If you reset your counts after reaching your limit, the lock stays on until midnight.
 - The lock uses the same Accessibility access as counting. It does not need the “Display over other apps” permission, and it reads nothing else on your screen.
@@ -91,7 +91,7 @@ The app stores the following on your phone, in its private storage. We cannot se
 - **Time spent on Reels**: how long the Reels screen was open each day. If you stop swiping for more than three minutes, the extra time is not counted.
 - **Explore progress**: how many things you finished each day and the minutes they took, which ones you finished (both kept for two weeks, then deleted automatically), which task you accepted today and are still doing, and your best score in each game.
 - **Pause**: the time your pause ends and the last pause length you chose.
-- **Reel lock**: your limit, your quiet hours, whether the lock is gentle or strict, any looser change that is waiting for tomorrow (and the day it starts), how many times you unlocked today and when the current unlock ends, and the day your limit was reached.
+- **Reel lock**: your limit, your quiet hours, whether the lock is gentle or strict, which rules were on when you last switched the lock off (so switching it back on can bring them back), whether you have seen the explanation of the lock, how many times you unlocked today and when the current unlock ends, and the day your limit was reached.
 - **Troubleshooting information**: a few timestamps (such as when the service started, when Instagram was last seen, when the Reels screen was last recognised and when the last reel was counted). If the app cannot recognise the Reels screen, it may also keep a short list of the technical names of reel-related screen elements it noticed and the Instagram version that was installed when the Reels screen was last recognised. This powers the Status and “Reel Counter Disappeared?” help in the Help tab.
 - **Settings and small bits of state**: for example whether milestone messages are on, whether vibration on milestones is on, whether the break reminder and the evening wind-down are on and their times, your chosen pill color, whether you closed the welcome card, whether first-time setup is done, and the date, count and wording of the last milestone message shown (so the same one is not repeated straight away).
 - **Your agreement** to the Accessibility notice and, while the counter is off, the time you switched it off (kept for up to 30 days, as described above).
@@ -162,7 +162,7 @@ ScrollClock is excluded from Android’s backup. If you reinstall the app or set
 ## Your choices and deleting your data
 
 - Switch the Accessibility service off at any time: in Android’s Accessibility settings, or with one tap in the app, the Quick Settings tile or the app-icon shortcut. This stops all counting immediately and is how you withdraw your agreement. The record of your agreement is deleted after 30 days off, or when you uninstall the app or clear its storage.
-- Switch off the Reel lock in Settings. Switching a rule off, or making it easier, starts the next day, as described above.
+- Switch off the Reel lock in Settings. It turns off at once.
 - Tap “Reset all counts” in the Help tab to erase your saved reel counts, time spent, streak history, peak hours, weekly recaps and your Explore progress (things finished and tasks in progress). Your best game scores, your settings (including your Reel lock settings), your mascot picture and your purchase are kept.
 - Tap “Use default” in the Premium tab to remove your custom mascot picture.
 - Turn off “Vibrate on milestones” (or “Milestone messages”) in the Stats tab under Settings, and turn off the break reminder and the wind-down reminder where you set them.
