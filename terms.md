@@ -7,7 +7,7 @@ permalink: /terms/
 
 # ScrollClock Terms of Use
 
-Last updated: 30 November 2026
+Last updated: 1 December 2026
 
 ScrollClock (“the app”) is an Android app published by AshMade (“I”, “me”). These terms cover using the app and the optional one-time purchase called Premium (shown in the app as “Custom mascot”). Please read them together with the [Privacy Policy](../), which explains what the app does with information.
 
@@ -94,7 +94,7 @@ The picture you choose for the counter stays on your phone and is never uploaded
 
 ScrollClock uses Android’s Accessibility service only as the Privacy Policy describes. It is off until you switch it on, and you can switch it off at any time.
 
-The Reel lock is optional and off until you switch it on in Settings. You choose the limit and the quiet hours, and whether the lock is gentle or strict. It covers only the Reels screen, and it always has a “Leave Reels” button, which takes you to your home screen. Making the lock easier starts the next day, so it cannot be dropped on impulse. The lock is a self-control tool. It cannot stop you from switching ScrollClock off in Android settings, and I am not responsible for scrolling you do while the counter is off.
+The Reel lock is optional and off until you switch it on in Settings. You choose the limit and the quiet hours, and whether the lock is gentle or strict. It covers only the Reels screen, and it always has a “Leave Reels” button, which takes you to your home screen. You can switch the lock off or change it at any time in Settings, and the change applies at once. The lock is a self-control tool. It cannot stop you from switching ScrollClock off in Android settings, and I am not responsible for scrolling you do while the counter is off.
 
 Some payment and banking apps refuse to open while any accessibility service is switched on. That is those apps’ own security rule. ScrollClock lets you switch the counter off quickly for that reason, as the Privacy Policy explains under “Payment and banking apps”.
 
