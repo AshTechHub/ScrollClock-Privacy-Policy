@@ -1,7 +1,7 @@
 ---
 layout: default
 title: ScrollClock Terms of Use
-description: Terms of use for the ScrollClock app and its optional one-time Premium purchase (Custom mascot): what you get, payment, refunds, and how to contact me.
+description: Terms of use for the ScrollClock app and its optional one-time Premium purchase (Custom mascot). What you get, payment, refunds, and how to contact me.
 permalink: /terms/
 ---
 
@@ -13,7 +13,7 @@ permalink: /terms/
 
 # ScrollClock Terms of Use
 
-Last updated: 25 November 2026
+Last updated: 30 November 2026
 
 ScrollClock (“the app”) is an Android app published by AshMade (“I”, “me”). These terms cover using the app and the optional one-time purchase called Premium (shown in the app as “Custom mascot”). Please read them together with the [Privacy Policy](../), which explains what the app does with information.
 
