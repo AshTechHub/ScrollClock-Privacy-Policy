@@ -5,12 +5,6 @@ description: Terms of use for the ScrollClock app and its optional one-time Prem
 permalink: /terms/
 ---
 
-<!--
-  BEFORE YOU PUBLISH: replace every highlighted field below (<mark>[like this]</mark>) with your own details:
-  your full name (sections 1 and 13), your address (section 1) and your phone number (sections 1 and 13).
-  Also decide the refund window in section 6, then delete this comment.
--->
-
 # ScrollClock Terms of Use
 
 Last updated: 30 November 2026
@@ -73,8 +67,7 @@ Google may give me limited order information in Play Console (for example the or
 
 1. Premium did not unlock, even after you reopened the app with internet on and tapped “Restore purchase” in the Premium tab.
 2. You were charged more than once for Premium on the same Google account.
-3. Premium has a fault that stops it working as described, and I cannot fix it within 7 days of you telling me. <mark>[Your choice: you can change 7 days.]</mark>
-
+3. Premium has a fault that stops it working as described, and I cannot fix it within 7 days of you telling me.
 **After 7 days.** I will refund in the same three cases if the problem is one I caused or cannot fix. I will also refund if I permanently remove the Premium features you paid for.
 
 **Not covered.** I do not refund a change of mind after Google’s 48 hours, unless the law says I must.
