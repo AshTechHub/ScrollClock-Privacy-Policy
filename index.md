@@ -6,7 +6,7 @@ description: How ScrollClock handles information. Your counts and settings stay 
 
 # ScrollClock Privacy Policy
 
-Last updated: 1 December 2026
+Last updated: 2 December 2026
 
 ScrollClock (“the app”) is an Android app published by AshMade (“I”, “me”). It counts the Instagram Reels you scroll through each day and shows you the number, together with the time you spend on Reels. It also offers streaks, weekly recaps, a yearly estimate based on your own average, home-screen widgets, reminders, an optional Reel lock, and an Explore tab with simple things to do instead of scrolling. This policy explains what the app does with information. The terms of the optional purchase are in the [Terms of Use](terms/).
 
@@ -17,9 +17,9 @@ Contact: [appsbyashtech@gmail.com](mailto:appsbyashtech@gmail.com)
 - Your reel counts, time spent, streaks, Explore progress, settings and mascot picture stay on your phone. We run no servers for the app and cannot see any of it.
 - There are no accounts, no ads, no analytics, no tracking and no third-party services, apart from Google Play’s own billing library, which handles the optional one-time purchase.
 - The app does not send your information to us or to anyone else. Information leaves your phone only when you choose to send it yourself: an email report, a picture you share, or a data file you export.
-- The only time the app itself contacts the internet is through Google Play’s billing library for the optional purchase. It talks to Google Play, not to us. This is why the app lists the internet and network-status permissions. The app also lists the vibration permission, used only for the optional milestone vibration.
+- The only time the app itself contacts the internet is through Google Play’s billing library (and the Google components it includes) for the optional purchase. It talks to Google, not to us. This is why the app lists the internet and network-status permissions. The app also lists the vibration permission, used only for the optional milestone vibration.
 - ScrollClock uses Android’s Accessibility service, which is off until you switch it on yourself. You can switch it off at any time with one tap, for example before you pay with a payment app (see “Payment and banking apps”).
-- The optional Reel lock is off until you switch it on in Settings. When it is on, ScrollClock can cover the Reels screen with a lock screen at the limit or quiet hours you chose. The only action the app ever takes is going to your home screen when you tap “Leave Reels” on that lock screen.
+- The optional Reel lock is off until you switch it on in Settings. When it is on, ScrollClock can cover the Reels screen with a lock screen at the limit or quiet hours you chose. The only action the app takes on your behalf is when you tap “Leave Reels” on that lock screen: it taps the Home tab in Instagram’s bottom bar for you or, if it cannot find that tab, takes you to your phone’s home screen.
 - The app is excluded from Android’s backup. You can move your history to a new phone with Export and Import.
 - Old data is cleaned up automatically, you can erase your counts inside the app at any time, and uninstalling removes everything.
 
@@ -40,7 +40,7 @@ All of the following happens on your phone:
 
 ## How the app uses Android’s Accessibility service
 
-ScrollClock uses Android’s Accessibility service to notice when you swipe to the next reel in Instagram, so it can count it, measure how long the Reels screen is open, and show the floating counter. If you switch on the optional Reel lock, the app also uses it to know when the Reels screen is open, so it can cover that screen with a lock screen while your limit or quiet hours apply. It is not used for anything else. The app does not perform actions on your behalf, with one exception: when you tap “Leave Reels” on the lock screen, the app takes you to your phone’s home screen.
+ScrollClock uses Android’s Accessibility service to notice when you swipe to the next reel in Instagram, so it can count it, measure how long the Reels screen is open, and show the floating counter. If you switch on the optional Reel lock, the app also uses it to know when the Reels screen is open, so it can cover that screen with a lock screen while your limit or quiet hours apply. It is not used for anything else. The app does not perform actions on your behalf, with one exception: when you tap “Leave Reels” on the lock screen, the app taps the Home tab in Instagram’s bottom bar for you. If it cannot find that tab, it takes you to your phone’s home screen instead.
 
 While Instagram is open, Android tells the app:
 
@@ -49,6 +49,8 @@ While Instagram is open, Android tells the app:
 - when the Reels feed scrolls.
 
 The app does not read the text on your screen. It does not read your messages, comments, posts, usernames or passwords, and it does not take screenshots or record your screen. Android’s Accessibility permission is broad and would technically allow an app to do those things, but ScrollClock does not use it that way.
+
+The one small exception is the “Leave Reels” button. To find Instagram’s Home tab, the app briefly looks at the accessibility labels (for example “Home”) of elements in Instagram’s bottom bar. This happens only when you tap “Leave Reels”. The labels are not stored or sent anywhere.
 
 **Other apps.** Android also tells the app when windows of other apps appear. The app ignores what is in them. It only checks which app has the focus, so it can hide the floating counter when you leave Instagram, and it keeps no record of which apps you use. So that a keyboard does not hide the counter, the app also looks at which keyboard apps are enabled on your phone; this list is not stored or sent anywhere. To know whether ScrollClock itself is switched on, the app reads Android’s list of enabled accessibility services and looks only for its own entry.
 
@@ -62,7 +64,7 @@ Some payment and banking apps (UPI apps included) check whether any accessibilit
 
 - ScrollClock does not hide from those checks and does not try to.
 - ScrollClock does not read, record or interact with the screens of your payment apps, and it keeps no record of which payment apps you use.
-- To switch the counter off before you pay: tap “Paying with a payment app?” on the Today tab, use “Payment apps” in the Help tab, use the ScrollClock Quick Settings tile (you add it yourself), long-press the app icon and choose “Counter off”, or switch it off in Android’s Accessibility settings. Nothing is counted while it is off.
+- To switch the counter off before you pay: tap “Paying with a payment app?” on the Today tab, use “Payment apps” in the Help tab, use the ScrollClock Quick Settings tile (you add it yourself, or accept Android’s prompt to add it), long-press the app icon and choose “Counter off”, or switch it off in Android’s Accessibility settings. Nothing is counted while it is off.
 - To switch it on again, use “Turn counter on” in the app, the tile, or the “Counter on” shortcut. Android then opens Accessibility settings, where you switch ScrollClock on.
 - The tile and the shortcuts only switch the counter off and open Android’s settings. They collect nothing. The tile checks whether the counter is on so that it can show “Counting” or “Off”.
 
@@ -72,11 +74,11 @@ On newer versions of Android, Advanced Protection mode may stop apps like Scroll
 
 The Reel lock is off until you switch it on in Settings. You can choose a daily limit, quiet hours, or both, and whether the lock is gentle or strict. When your limit is reached or quiet hours begin, and you are on the Reels screen in Instagram, ScrollClock covers that screen with its own lock screen. Only the Reels screen is covered. The rest of Instagram works as usual.
 
-- The lock screen has a “Leave Reels” button, which takes you to your phone’s home screen. In gentle mode it also lets you unlock Reels for 5 minutes, up to 3 times a day. In strict mode there is no unlocking.
+- The lock screen has a “Leave Reels” button, which taps the Home tab in Instagram’s bottom bar for you, or takes you to your phone’s home screen if that tab cannot be found. In gentle mode it also lets you unlock Reels for 5 minutes, up to 3 times a day. In strict mode there is no unlocking.
 - You can change the lock or switch it off at any time in Settings, and every change applies at once.
 - While a strict lock applies, pausing the counter is not available.
 - If you reset your counts after reaching your limit, the lock stays on until midnight.
-- The lock uses the same Accessibility access as counting. It does not need the “Display over other apps” permission, and it reads nothing else on your screen.
+- The lock uses the same Accessibility access as counting. It does not need the “Display over other apps” permission, and, apart from the Home-tab lookup described above when you tap “Leave Reels”, it reads nothing else on your screen.
 - The lock works only while the counter is switched on. If you switch ScrollClock off in Android settings, or with the tile or the shortcut, the lock is off too.
 - The first time you switch a lock rule on, the app explains what the lock does and asks you to confirm.
 - Your lock settings are stored on your phone, as listed below. Nothing is sent anywhere.
@@ -96,19 +98,19 @@ The app stores the following on your phone, in its private storage. We cannot se
 - **Settings and small bits of state**: for example whether milestone messages are on, whether vibration on milestones is on, whether the break reminder and the evening wind-down are on and their times, your chosen pill color, whether you closed the welcome card, whether first-time setup is done, and the date, count and wording of the last milestone message shown (so the same one is not repeated straight away).
 - **Your agreement** to the Accessibility notice and, while the counter is off, the time you switched it off (kept for up to 30 days, as described above).
 - **Whether the mascot unlock is active**: a simple yes or no, so the app does not have to wait for the store each time.
-- **A custom mascot picture, if you choose one**: the picture is copied into the app’s private storage, made smaller, and any editing (such as removing the background) happens on your phone. The app can only read the single picture or file you pick in Android’s photo picker, and the picture never leaves your phone.
+- **A custom mascot picture, if you choose one**: the picture is copied into the app’s private storage, made smaller, and any editing (such as removing the background) happens on your phone. The app can only read the single picture or file you pick in Android’s photo picker or file picker, and the picture never leaves your phone.
 - **Temporary files**: a picture you share, or a data file you export, is first made in the app’s temporary storage. The app deletes these files automatically after about a day.
 
 The messages the app shows (milestone banners on the floating counter, the short line under your time spent, the streak messages on the Stats page, and the ideas and tips in the Explore tab) are chosen from text built into the app, based only on your counts, time, streaks and the time of day. No information about you leaves your phone to produce them. When a milestone message appears, the app can also vibrate your phone briefly. Whether it vibrates, and how many taps, depends only on your count. No information leaves your phone to do this. The yearly estimate on the Stats tab is worked out on your phone each time from your daily counts and times. It is not stored or sent anywhere.
 
 ## Automatic clean-up
 
-About once a day, ScrollClock tidies up after itself:
+About once a day, when you open the app, ScrollClock tidies up after itself:
 
 - Explore progress older than two weeks is deleted (the app only ever shows the last seven days).
 - Hourly detail older than about a month is deleted.
 - Temporary files made for sharing and exporting are deleted after about a day.
-- If the counter has been off for more than 30 days, the record of your agreement is deleted.
+- If the counter has been off for more than 30 days, the record of your agreement is deleted (this is checked when you open the app or when the service starts or stops).
 
 The count of Reel lock unlocks covers one day only and starts again the next day. Your daily counts and your best game scores are kept until you reset or uninstall, because your stats, levels and streaks are built from them.
 
@@ -120,7 +122,7 @@ If you add a ScrollClock widget to your home screen, it shows today’s count, y
 
 These only happen when you tap the button for them.
 
-- **Share a picture** (your streak or your weekly recap). ScrollClock draws a picture on your phone: the app name, the number of days or reels, the dates of the week with a bar for each day, and a short line of text. It hands the picture to Android’s share sheet, and it goes only to the app you pick. That app’s own privacy policy applies to what it does with it. We do not receive it.
+- **Share a picture** (your streak or your weekly recap). ScrollClock draws a picture on your phone: the app name, the number of days or reels, the dates of the week with a bar for each day, a short line of text, and the mascot (the built-in one, or your own picture if you have the optional purchase). It hands the picture to Android’s share sheet, and it goes only to the app you pick. That app’s own privacy policy applies to what it does with it. We do not receive it.
 - **Export my data (CSV).** ScrollClock makes two small files: one row per day (date, reels, minutes on Reels, and whether the counter was running) and reels per hour for the last month. They are handed to Android’s share sheet in the same way. The files are plain text and are not encrypted, and they show when you were scrolling, so share them only with people and apps you trust.
 - **Import my data (CSV).** You pick the files with Android’s file picker. The app can read only the files you pick (up to 2 MB each), checks every row, and adds the history to your phone without replacing larger numbers that are already there. Nothing is uploaded.
 
@@ -131,7 +133,7 @@ Copies of pictures and files that you sent to other apps or saved elsewhere stay
 Using your own mascot picture is an optional one-time purchase made through Google Play. The terms of the purchase, such as refunds and restoring it, are in the [Terms of Use](terms/).
 
 - Google Play handles the payment. Your card or payment details never reach us, and Google’s own terms and privacy policy apply to the purchase.
-- To do this, the app uses Google Play’s billing library, which needs an internet connection. The app uses it to show the price, start the purchase, and check what your Google account has bought. It checks again when the app opens, so a refund removes the unlock. It also does this after you reinstall the app, or when you tap “Restore purchase”.
+- To do this, the app uses Google Play’s billing library (which includes some Google components), and it needs an internet connection. Google’s own privacy policy applies to what that library does. The app uses it to show the price, start the purchase, and check what your Google account has bought. It checks again when the app opens (at most about once every 10 minutes, and only when Google Play can be reached), so a refund removes the unlock the next time a check succeeds. If Google Play cannot be reached, the app keeps the last answer. It also checks after you reinstall the app, or when you tap “Restore purchase”.
 - We have no accounts. Your purchase is tied to your Google account in Google Play, not to us.
 - Google may give us limited order information in Play Console (for example the order number, the product, the date and the country). We use it only to handle purchases, refunds and support.
 
@@ -142,18 +144,19 @@ Using your own mascot picture is an optional one-time purchase made through Goog
 - **Internet and network state**: used only by Google Play’s billing library for the optional purchase.
 - **Quick Settings tile** (only if you add the tile): lets Android show the ScrollClock tile. It gives the app no access to your information.
 - **Seeing whether Instagram is installed**: used to check that Instagram is there and, in the optional support report, to show its version.
+- **Which store installed ScrollClock**: the app reads this on your phone only, to decide whether to show the “Allow restricted settings” hint (needed mainly for apps installed outside Google Play). It is not stored or sent.
 
 The app does not ask for, and cannot use, your location, contacts, camera, microphone, calls, messages or calendar. It can read only a single picture or file that you choose yourself in Android’s pickers. When you tap “Privacy policy” in the app, your browser (not ScrollClock) opens this policy’s web page, which is hosted on GitHub Pages.
 
 ## Information we receive
 
-We receive nothing automatically. The only exception is the optional “Email report” button in the Help tab. If you tap it, the app opens your own email app with a report already written. The report starts with a space where you can describe the problem, then an automatic part containing your phone’s manufacturer and model, your Android version (API level), the ScrollClock version, your Instagram version (the app checks whether Instagram is installed, and which version, only for this report), whether the service is on, the timing information described above, and the technical names of Instagram screen elements. The automatic part does not include your reel counts. What you type in the description is up to you, so please do not include personal information. Nothing is sent unless you press Send in your email app. You can read and edit the whole report first.
+We receive nothing automatically. The only exception is the optional “Email report” button in the Help tab. If you tap it, the app opens your own email app with a report already written. The report starts with a space where you can describe the problem, then an automatic part containing your phone’s manufacturer and model, your Android version (API level), the ScrollClock version, your Instagram version (the app checks whether Instagram is installed, and which version, only for this report), whether the service is on, the timing information described above, and the technical names of Instagram screen elements. The automatic part does not include your reel counts. What you type in the description is up to you, so please do not include personal information. Nothing is sent unless you press Send in your email app. You can read and edit the whole report first. The “Copy report” button puts the same text on your phone’s clipboard instead; nothing is sent, and you can paste it wherever you like.
 
 If you send it, we receive the report and your email address, plus anything else you write. We use them only to look into counting problems and to reply to you, and we keep them for up to 12 months, or delete them sooner on request. Anything else you choose to send us yourself, such as a picture or file you share with us, is used only to reply to you.
 
 ## Who we share information with
 
-We do not sell or share your information. The app contains no advertising or analytics code and no third-party SDKs other than Google Play’s billing library described above. If you email us a report, it passes through your email provider and ours, as any email does. If you share a picture or file, it goes to the app you choose, as described above.
+We do not sell or share your information. The app contains no advertising or analytics code and no third-party SDKs other than Google Play’s billing library (and the Google components it includes) described above. If you email us a report, it passes through your email provider and ours, as any email does. If you share a picture or file, it goes to the app you choose, as described above.
 
 ## Backup and reinstalling
 
